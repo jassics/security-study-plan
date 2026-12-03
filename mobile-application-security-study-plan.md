@@ -133,6 +133,7 @@ Goal: get hands-on experience.
 1. Mobile application security or mobile pentesting courses with hands-on labs.  
 2. Android/iOS development basics (optional but helpful to understand code).  
 3. General web/API security courses to strengthen backend testing.
+4. [8kSec Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/) - free roadmap from app testing (MASTG, Frida, pinning/root bypass) up to kernel exploitation.
 
 ---
 
