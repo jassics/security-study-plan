@@ -138,3 +138,7 @@ You can check [some common answers from here](https://ayedot.com/119/MiniBlog/Ge
 
 ## Let's contribute and grow this repo together
 **Want to contribute? Please [fork the repo](https://github.com/jassics/security-study-plan/fork) and [send PR for review](https://github.com/jassics/security-study-plan/pulls)**
+
+## About the author
+
+Created by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent security advisor who works with startups as a [fractional CISO](https://sanjeevjaiswal.com/fractional-ciso/) and security architect. Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
