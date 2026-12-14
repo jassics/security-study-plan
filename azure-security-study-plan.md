@@ -94,3 +94,4 @@ Monitoring and responding to threats.
 ### Labs & Practice
 - [Azure Citadel](https://azurecitadel.com/)
 - [Microsoft GitHub Labs](https://github.com/MicrosoftLearning) (Search for AZ-500)
+- [SC-900 practice questions (Cert900)](https://cert900.com/microsoft-sc-900-practice-test)
