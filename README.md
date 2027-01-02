@@ -140,3 +140,7 @@ You can check [some common answers from here](https://ayedot.com/119/MiniBlog/Ge
 **Want to contribute? Please [fork the repo](https://github.com/jassics/security-study-plan/fork) and [send PR for review](https://github.com/jassics/security-study-plan/pulls)**
 
 For a new study plan, start from [_template.md](_template.md) and keep the section order, durations, and `- [ ]` checkbox style consistent with the existing plans.
+
+## About the author
+
+Created by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent security advisor who works with startups as a [fractional CISO](https://sanjeevjaiswal.com/fractional-ciso/) and security architect. Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
