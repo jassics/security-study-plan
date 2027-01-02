@@ -155,7 +155,7 @@ AWS has awesome lists of whitepapers related to AWS Security. We are adding few 
 - [ ] Try AWS CTF from [flaws.cloud](http://flaws.cloud/). Here is [solution on YouTube](https://www.youtube.com/playlist?list=PLRTsCutScZnzo3uV_79Dur73kqskfaTMS) as well
 - [ ] Next level is at [flaws2.cloud](http://flaws2.cloud/)
 - [ ] Try [Well Architected Framework: Security](https://www.wellarchitectedlabs.com/security/) Labs
-- [ ] [AWS Security Workshops](https://awssecworkshops.com/workshops/)
+- [ ] [AWS Security Workshops](https://workshops.aws/categories/Security)
 - [ ] Check other good tools like Prowler and ScoutSuite as well.
 - [ ] [RansomLeak Cloud Security labs](https://ransomleak.com/catalogue/cloud-security/) - browser-based S3, IAM, access-key, and metadata scenarios, no AWS account needed
 

@@ -38,8 +38,12 @@ I created this repo after seeing [coding-interview-security](https://github.com/
 > I created this study plan to help people looking for guidance and help to plan and prepare for a job-specific skill set.
 If you study 3-4 hours per day for the next 6 months, you can get high-paying jobs, provided you do lots of hands-on work, go through each necessary topic/concept more than thrice, and come from a tech background. This worked in my case.
 
+<!-- -->
+
 > [!TIP]
 > Please note that some topics would be common for any listed security roles. Check [common-skills-study-plan](common-skills-study-plan.md)
+
+<!-- -->
 
 > [!NOTE]
 > I will add study references from the beginners' perspective and cover advanced-level topics.
@@ -91,13 +95,12 @@ See if you can finish your resume in 1-2 pages. Check the 1-page resume below li
 1. [One page resume template from zety.com](https://zety.com/blog/one-page-resume-templates)
 2. [Easy Resume](https://www.easyresume.io/)
 3. [Various Security Resume sample from qwikresume.com](https://www.qwikresume.com/resume-samples/security-engineer/)
-4. [How To Write a Security Engineer Resume (With Example)](https://www.indeed.com/career-advice/resumes-cover-letters/security-engineer-resume)
-5. [Network Security Engineer Sample](https://enhancv.com/resume-examples/network-security-engineer/)
-6. [Cloud Security Engineer Resume](https://www.hireitpeople.com/resume-database/68-network-and-systems-administrators-resumes/138883-cloud-security-engineer-resume)
-7. [AWS Security Engineer Resume](https://www.livecareer.com/resume-search/r/aws-solutions-architect-cloud-security-engineer-dfe9b3bd87d04311bcb32119da547271)
-8. [Lead DevSecOps Resume Example](https://www.livecareer.com/resume-search/r/lead-devsecops-engineer-53a226a3bebc4987af0dea7ce0c6740b)
-9. [Sr. DevSecOps Engineer Resume Example](https://www.livecareer.com/resume-search/r/sr-devsecops-engineer-81ad059140cf43fda69e77d614d65685)
-10. [Penetration Tester Consultant Resume Sample](https://www.livecareer.com/resume-search/r/penetration-tester-consultant-25926a15cbac482883f8d00d26da0d86)
+4. [Network Security Engineer Sample](https://enhancv.com/resume-examples/network-security-engineer/)
+5. [Cloud Security Engineer Resume](https://www.hireitpeople.com/resume-database/68-network-and-systems-administrators-resumes/138883-cloud-security-engineer-resume)
+6. [AWS Security Engineer Resume](https://www.livecareer.com/resume-search/r/aws-solutions-architect-cloud-security-engineer-dfe9b3bd87d04311bcb32119da547271)
+7. [Lead DevSecOps Resume Example](https://www.livecareer.com/resume-search/r/lead-devsecops-engineer-53a226a3bebc4987af0dea7ce0c6740b)
+8. [Sr. DevSecOps Engineer Resume Example](https://www.livecareer.com/resume-search/r/sr-devsecops-engineer-81ad059140cf43fda69e77d614d65685)
+9. [Penetration Tester Consultant Resume Sample](https://www.livecareer.com/resume-search/r/penetration-tester-consultant-25926a15cbac482883f8d00d26da0d86)
 
 ## Finding the right job
 You might see hundreds of job openings, some of which may be from your dream company. But once you look closely, they don't match your skills. The job title was a little misleading and more of a generic description. Security researchers or security analysts are just a few examples.

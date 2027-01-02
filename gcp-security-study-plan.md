@@ -129,12 +129,12 @@ GCP has awesome lists of whitepapers related to GCP Security. We are adding few 
 
 ### Week 10-11: Reading & Analysis
 - [ ] [GCP Overview](https://cloud.google.com/docs/overview) - One of the important whitepapers to understand an overview of GCP
-- [ ] [Introduction to GCP Security Whitepaper](https://cloud.google.com/static/docs/security/overview/resources/google_security_wp.pdf)
+- [ ] [Introduction to GCP Security Whitepaper](https://docs.cloud.google.com/docs/security/overview/whitepaper)
 - [ ] [Google Cloud Security Foundation Guide](https://services.google.com/fh/files/misc/google-cloud-security-foundations-guide.pdf)
 - [ ] [GCP Well-Architected Security Pillar](https://cloud.google.com/architecture/framework/security)
 - [ ] [Risk Governance of Digital Transformation](https://services.google.com/fh/files/misc/risk-governance-of-digital-transformation.pdf)
 - [ ] [Google Cloud recommended security checklist](https://cloud.google.com/blog/products/identity-security/introducing-the-google-cloud-recommended-security-checklist) - official tiered checklist of 60 controls across six domains (authentication/authorization, organization resource management, infrastructure resource management, data protection, network security, and monitoring/logging/alerting), grouped Basic / Intermediate / Advanced. Pair it with the [Google Cloud security best practices catalog](https://cloud.google.com/docs/security/security-best-practices-catalog) and the [Cloud Security Best Practices Center](https://cloud.google.com/security/best-practices)
-- [ ] [Google Infrastructure Security Design Overview](https://cloud.google.com/static/docs/security/infrastructure/design/resources/google_infrastructure_whitepaper_fa.pdf)
+- [ ] [Google Infrastructure Security Design Overview](https://docs.cloud.google.com/docs/security/infrastructure/design)
 - [ ] [NIST Cybersecurity Framework in the GCP cloud](https://services.google.com/fh/files/misc/gcp_nist_cybersecurity_framework.pdf)
 - [ ] [NIST 800-144 Security and Privacy in Public Cloud Computing](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf)
 

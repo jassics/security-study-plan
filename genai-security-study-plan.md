@@ -203,7 +203,7 @@ Note: I am not writing anything that would require core AI/ML skills. It's all a
 - [ ] Complete [Gandalf LLM Security Challenge](https://gandalf.lakera.ai/)
 - [ ] Try [Prompt Airlines CTF](https://promptairlines.com/)
 - [ ] Practice with [LLM Security Portal](https://llmsecurity.net/)
-- [ ] Work through the [OWASP GenAI Red Teaming Guide v1.0](https://genai.owasp.org/initiatives/genai-red-teaming-initiative/) blueprint — it splits red teaming into four evaluation phases (model, implementation, system, and runtime/human & agentic), each with its own checklist, plus appendices on metrics, tools/datasets, continuous monitoring, and agentic red-teaming tasks (GenAI Red Teaming Guide v1.0)
+- [ ] Work through the [OWASP GenAI Red Teaming Guide v1.0](https://genai.owasp.org/2025/01/22/announcing-the-owasp-gen-ai-red-teaming-guide/) blueprint — it splits red teaming into four evaluation phases (model, implementation, system, and runtime/human & agentic), each with its own checklist, plus appendices on metrics, tools/datasets, continuous monitoring, and agentic red-teaming tasks (GenAI Red Teaming Guide v1.0)
 - [ ] Score one finding yourself with the [AIVSS calculator](https://aivss.owasp.org/) and compare it to a plain CVSS v4.0 score
 
 ---
@@ -713,7 +713,7 @@ This section flips the lens: instead of securing GenAI systems, it covers using 
 - [ ] **Challenges & CTFs**
 - [ ] [Gandalf: LLM Security Challenge](https://gandalf.lakera.ai/)
 - [ ] [Prompt Airlines: AI Security CTF](https://promptairlines.com/)
-- [ ] [SecOps Group: Certified AI/ML Pentester Exam](https://secops.group/product/certified-ai-ml-pentester/)
+- [ ] [SecOps Group: Certified AI/ML Pentester Exam](https://pentestingexams.com/certifications/professional/certified-ai-ml-pentester/)
 
 ## Videos
 - [ ] **Videos**
@@ -727,7 +727,7 @@ This section flips the lens: instead of securing GenAI systems, it covers using 
 - [ ] [OWASP GenAI Data Security: Risks and Mitigations 2026](https://genai.owasp.org/resource/owasp-genai-data-security-risks-mitigations-2026/)
 - [ ] LLM and GenAI Data Security Best Practices 2025 (OWASP GenAI Security Project)
 - [ ] [OWASP GenAI Incident Response Guide v1.0](https://genai.owasp.org/resource/genai-incident-response-guide-1-0/)
-- [ ] [OWASP GenAI Red Teaming Guide v1.0](https://genai.owasp.org/initiatives/genai-red-teaming-initiative/)
+- [ ] [OWASP GenAI Red Teaming Guide v1.0](https://genai.owasp.org/2025/01/22/announcing-the-owasp-gen-ai-red-teaming-guide/)
 - [ ] [NIST AI 600-1: Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 - [ ] [NIST AI RMF Playbook](https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook)
 - [ ] [NIST AI 100-2e2025: Adversarial Machine Learning](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) *(current edition)*
@@ -793,7 +793,7 @@ This section flips the lens: instead of securing GenAI systems, it covers using 
 
 ### AI/ML Security Certifications
 - [ ] **Certified AI/ML Pentester**
-  - [ ] [SecOps Group Certification](https://secops.group/product/certified-ai-ml-pentester/)
+  - [ ] [SecOps Group Certification](https://pentestingexams.com/certifications/professional/certified-ai-ml-pentester/)
   - [ ] Covers LLM penetration testing methodologies
   - [ ] Hands-on practical assessments
 

@@ -164,7 +164,6 @@ There are many job roles/titles which make it as a mandatory skill, such as: App
 - [ ] [50 most popular Linux and Terminal Commands](https://www.youtube.com/watch?v=ZtqBQ68cfJc)
 - [ ] [Basics of Computer Networking](https://www.youtube.com/watch?v=0j6-QFnnwQk)
 - [ ] [Computer Networking Full Course: Recommended](https://www.youtube.com/watch?v=qiQR5rTSshw&t=14s)
-- [ ] [Python Security Best Practices](https://www.youtube.com/watch?v=ZDzDpapddPg)
 - [ ] [Security Checks for Python Code](https://www.youtube.com/watch?v=zVIfH89oWno)
 - [ ] [Intro to Python for Security Professionals](https://www.youtube.com/watch?v=pFMzgPGfl4w)
 - [ ] [Cloud Computing Playlist by Flexmind](https://www.youtube.com/playlist?list=PLRTsCutScZnyfH0NLaOJxDEn2ZWZuBlup)

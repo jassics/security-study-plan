@@ -251,7 +251,6 @@ crAPI uses a microservices architecture and is composed of several services whic
 
 ## Certifications
 - [ ] [CSSLP](https://www.isc2.org/Certifications/CSSLP)
-- [ ] [API Security Architect Certification](https://apiacademy.co/2020/07/api-security-architect-certification/)
 - [ ] [Certified API Security Professional](https://www.practical-devsecops.com/certified-api-security-professional/)
 
 ## Interview Questions

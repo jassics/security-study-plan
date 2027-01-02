@@ -81,11 +81,11 @@ Understand the fundamental concepts on what it is, how it can be vulnerable and 
 - [ ] Very good at [OWASP Top 10:2025](https://owasp.org/Top10/2025/) (current edition, announced Nov 2025 at Global AppSec DC, final release Jan 2026) and [OWASP Top 10 for API 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/) (latest API edition)
    - [ ] What changed from 2021: two new categories — **A03:2025 Software Supply Chain Failures** (widened from "Vulnerable and Outdated Components" to cover dependencies, build systems and distribution) and **A10:2025 Mishandling of Exceptional Conditions**. Broken Access Control stays at A01 and now absorbs SSRF; Security Misconfiguration climbs to A02. See also [Software Supply Chain Security Study Plan](software-supply-chain-security-study-plan.md) for A03 depth.
    - [ ] [OWASP Top 10 for Web 2021](https://owasp.org/Top10/2021/) — **historical**, but still worth reading: a lot of tooling, training material and interview questions are still written against the 2021 IDs, so you need to be able to translate between the two.
-- [ ] Go through [OWASP Secure Code Review Guide](https://owasp.org/www-pdf-archive/OWASP_Code_Review_Guide_v2.pdf), understand what to verify and how to use this guide.
+- [ ] Go through [OWASP Secure Code Review Guide](https://owasp.org/www-project-code-review-guide/assets/OWASP_Code_Review_Guide_v2.pdf), understand what to verify and how to use this guide.
 - [ ] Very good at [OWASP ASVS 5.0.0](https://github.com/OWASP/ASVS/releases/download/v5.0.0_release/OWASP_Application_Security_Verification_Standard_5.0.0_en.pdf) (Application Security Verification Standard, released 30 May 2025 — [project page](https://owasp.org/www-project-application-security-verification-standard/)), it's your job to make every developer aware about it and must use while development.
    - [ ] What changed in 5.0: ~350 requirements across 17 chapters (down from 4.0's count, heavily deduplicated); the old V1 Architecture chapter was dissolved into the topic chapters; new chapters for Web Frontend Security, Self-Contained Tokens (JWT etc.), OAuth/OIDC and WebRTC; cryptography guidance updated with post-quantum considerations; password rules realigned to NIST SP 800-63; L1 streamlined for easier adoption.
 - [ ] Go through [OWASP Software Assurance maturity Model](https://owaspsamm.org/model/) (OSAMM), if you aim for a security architect role.
-- [ ] Understand what causes [BOLA](https://www.traceable.ai/blog-post/a-deep-dive-on-the-most-critical-api-vulnerability-bola-broken-object-level-authorization) and [BFLA](https://securityboulevard.com/2021/07/api-security-101-broken-function-level-authorization/) and try to be good at testing these vulnerabilities.
+- [ ] Understand what causes [BOLA](https://www.traceable.ai/blog-post/a-deep-dive-on-the-most-critical-api-vulnerability----bola-broken-object-level-authorization) and [BFLA](https://securityboulevard.com/2021/07/api-security-101-broken-function-level-authorization/) and try to be good at testing these vulnerabilities.
 - [ ] Various weak cipher suites, how to test, how to make developers aware about it
 - [ ] [Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) and [Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
 - [ ] Advanced SQL Injection
@@ -156,7 +156,7 @@ Don't learn this from this page — go to the dedicated plans:
 - [ ] [Writing Secure Code](https://www.amazon.in/Writing-Secure-Code-David-Leblanc/dp/0735617228/)
 - [ ] [The Tangled Web: A Guide to Securing Modern Web Applications](https://www.amazon.in/Tangled-Web-Securing-Modern-Applications/dp/1593273886)
 - [ ] [Alice and Bob Learn Application Security](https://www.amazon.in/Alice-Bob-Learn-Application-Security/dp/1119687357) 
-- [ ] [OWASP Code Review Guide](https://owasp.org/www-pdf-archive/OWASP_Code_Review_Guide_v2.pdf)
+- [ ] [OWASP Code Review Guide](https://owasp.org/www-project-code-review-guide/assets/OWASP_Code_Review_Guide_v2.pdf)
 
 ## Videos
 - [ ] [Introduction to Application Security](https://www.youtube.com/watch?v=4shFba3eRAc)
@@ -168,7 +168,6 @@ Don't learn this from this page — go to the dedicated plans:
 - [ ] [Application Security from SANS Institute](https://www.youtube.com/watch?v=T_nyN24QjEY)
 
 ## Courses
-- [ ] [Software Security on Coursera](https://www.coursera.org/learn/software-security)
 - [ ] [Cloud Application Security](https://www.coursera.org/learn/cloud-application-security)
 - [ ] [Application Security Guide - Udemy](https://www.udemy.com/course/application-security-the-complete-guide/)
 - [ ] [Sec522: Application Security: Securing Web Apps, APIs, and Microservices from SANS](https://www.sans.org/cyber-security-courses/application-security-securing-web-apps-api-microservices/) Really nice one but costly.

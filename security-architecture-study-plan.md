@@ -179,7 +179,7 @@ Try to map each reference diagram to:
 
 ## Books
 
-- [ ] [Enterprise Security Architecture: A Business-Driven Approach](https://www.amazon.com/Enterprise-Security-Architecture-Business-Driven-Information/dp/1420091260)
+- [ ] [Enterprise Security Architecture: A Business-Driven Approach](https://www.amazon.com/dp/157820318X)
 - [ ] [Agile Application Security](https://www.amazon.in/Agile-Application-Security-Enabling-Continuous/dp/9352136292/) – good for seeing how architecture and AppSec work together
 - [ ] [Security Engineering](https://www.cl.cam.ac.uk/~rja14/book.html) by Ross Anderson – classic reference on designing secure systems
 - [ ] [The Tangled Web: A Guide to Securing Modern Web Applications](https://www.amazon.in/Tangled-Web-Securing-Modern-Applications/dp/1593273886)
