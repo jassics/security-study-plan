@@ -172,6 +172,7 @@ There are many job roles/titles which make it as a mandatory skill, such as: App
 
 - [ ] [Introduction to Linux Commands and Scripting](https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting)
 - [ ] [Linux Fundamentals for Security Practitioners: Recommended](https://www.cybrary.it/course/linux-fundamentals-for-security-practitioners/)
+- [ ] [WebTerm Learn: Linux command line courses](https://learn.webterm.app/en/courses) - Hands-on exercises in a simulated terminal in the browser, free
 - [ ] [Computer Networking by georgia Tech on Udacity: Recommended](https://www.udacity.com/course/computer-networking--ud436)
 - [ ] [Bits and Bytes of Computer Networking by Google on Coursera](https://www.coursera.org/learn/computer-networking)
 - [ ] [Python for Cybersecurity Specialization](https://www.coursera.org/specializations/pythonforcybersecurity)
