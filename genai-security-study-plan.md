@@ -784,6 +784,7 @@ This section flips the lens: instead of securing GenAI systems, it covers using 
 - [ ] [Coursera: AI for Cybersecurity Specialization (Johns Hopkins)](https://www.coursera.org/specializations/ai-for-cybersecurity)
 - [ ] [AttackIQ: Foundations of AI Security](https://www.academy.attackiq.com/courses/foundations-of-ai-security)
 - [ ] [RansomLeak: OWASP LLM, Agentic, and MCP Top 10 exercises](https://ransomleak.com/catalogue/ai-security/)
+- [ ] [8kSec: AI Security Roadmap](https://www.8ksec.io/roadmaps/ai-security/)
 
 ## Certifications
 
