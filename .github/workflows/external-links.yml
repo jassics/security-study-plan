@@ -1,0 +1,26 @@
+name: External link report
+
+"on":
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  external-links:
+    name: Report broken external links
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Report only: results go to the run summary and never fail the job.
+      # 403 and 429 usually mean a site blocks bots, not that the page is gone.
+      - name: Check external links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-concurrency 8 --timeout 30 --accept 200..=299,403,429 './**/*.md'
+          fail: false

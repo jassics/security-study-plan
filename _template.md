@@ -1,7 +1,8 @@
 > [!NOTE]
 > Copy this file to `<role>-study-plan.md`, replace the placeholders, and delete this note.
 > Keep the section order, make every topic, lab, and resource a `- [ ]` checkbox, and give each topic section a `**Duration: N weeks**` line that matches the ToC.
-> Optional sections: Blogs / Other References, Whom to follow on X, Networking matters.
+> Leave out Hands-on Labs, Books, Videos, Courses, Certifications, or Interview Questions (and their ToC entries) if you have nothing to list.
+> Other optional sections: Blogs / Other References, Whom to follow on X, Networking matters.
 
 # <Role> Security Study Plan
 
@@ -24,6 +25,7 @@
 6. [Courses](#courses)
 7. [Certifications](#certifications)
 8. [Interview Questions](#interview-questions)
+9. [Next steps](#next-steps)
 
 ## Section Name
 **Duration: N weeks**
