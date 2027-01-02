@@ -11,6 +11,8 @@ This plan focuses on **ethical** OSINT and social engineering fundamentals.
 **Prerequisites:** [Common Security Skills Study Plan](common-skills-study-plan.md)
 
 
+**Estimated time:** 13-18 weeks at 3-4 hours/day
+
 ## In short
 
 - OSINT is about collecting and correlating **public information** from many sources.  
@@ -30,9 +32,8 @@ This plan focuses on **ethical** OSINT and social engineering fundamentals.
 7. [Books](#books)  
 8. [Videos](#videos)  
 9. [Courses](#courses)  
-10. [Certifications](#certifications)  
-11. [Interview Questions](#interview-questions)  
-12. [Next steps](#next-steps)
+10. [Interview Questions](#interview-questions)  
+11. [Next steps](#next-steps)
 
 
 ## OSINT Fundamentals
@@ -145,8 +146,6 @@ Goal: use OSINT and SE knowledge to improve defenses.
 - [ ] Red team or phishing simulation courses if relevant to your job.
 - [ ] [RansomLeak Social Engineering simulations](https://ransomleak.com/catalogue/security-awareness/) - phishing, vishing, smishing, deepfake, and pretexting exercises, free for individuals
 
-
-## Certifications
 
 ## Interview Questions
 

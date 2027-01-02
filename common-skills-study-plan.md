@@ -5,9 +5,16 @@ I have explained [what you need to learn in those common skills here](https://gi
 
 So, I will explain where to study and how much time you should devote to learning those concepts in these common skills so that you are job-ready and interview-ready too!
 
-**These 5 common skills are:**
+**Estimated time:** 11-19 weeks at 3-4 hours/day
 
 ## In short
+
+These 5 common skills are:
+- Linux basics and Linux commands
+- Networking fundamentals
+- Programming skills
+- Cloud computing
+- Git commands
 
 ## ToC
 1. [Linux Basics](#linux-basics-and-linux-commands) - 1-2 weeks
@@ -18,10 +25,8 @@ So, I will explain where to study and how much time you should devote to learnin
 6. [Books](#books)
 7. [Videos](#videos)
 8. [Courses](#courses)
-9. [Certifications](#certifications)
-10. [Networking matters](#networking-matters)
-11. [Interview Questions](#interview-questions)
-12. [Next steps](#next-steps)
+9. [Networking matters](#networking-matters)
+10. [Next steps](#next-steps)
 
 ## Linux Basics and Linux Commands
 **Duration: 1-2 weeks**
@@ -184,8 +189,6 @@ There are many job roles/titles which make it as a mandatory skill, such as: App
 - [ ] [Version Control with Git by Atlassian on Coursera](https://www.coursera.org/learn/version-control-with-git)
 - [ ] [Learn git and github by codecademy](https://www.codecademy.com/learn/learn-git)
 
-## Certifications
-
 ## Networking matters
 Once you are on track and now understands the heat, it's time to:
 - [ ] Make some good LinkedIn contacts from the application security domain.
@@ -196,8 +199,6 @@ Once you are on track and now understands the heat, it's time to:
 - [ ] Help someone who is still a beginner or struggling to understand appsec concepts. You will even learn better while guiding/helping others.
 
 By the time you cover all these checklists, you will be already on a way to have a good start in a web security job role. All the best!
-
-## Interview Questions
 
 ## Next steps
 - [Web Application Penetration Testing Study Plan](web-pentest-study-plan.md)

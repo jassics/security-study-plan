@@ -6,6 +6,8 @@ But first, **what** is **cryptography** ? cryptography is the **practice** and *
 
 <br>
 
+**Estimated time:** 10 weeks at 3-4 hours/day
+
 ## In short
 This plan has several objectives, in short :
 - learn about cryptography theoric concepts
@@ -18,15 +20,12 @@ This plan has several objectives, in short :
 3. [Cryptography Tools](#cryptography-tools) - 2 weeks
 4. [Cryptanalysis & Challenges](#cryptanalysis-and-challenges) - 2 weeks
 5. [Post-Quantum Cryptography (PQC)](#post-quantum-cryptography-pqc) - 2 weeks
-6. [Resources](#resources)
-7. [Hands-on Labs](#hands-on-labs)
-8. [Books](#books)
-9. [Videos](#videos)
-10. [Blogs / Other References](#blogs--other-references)
-11. [Courses](#courses)
-12. [Certifications](#certifications)
-13. [Interview Questions](#interview-questions)
-14. [Next steps](#next-steps)
+6. [Hands-on Labs](#hands-on-labs)
+7. [Books](#books)
+8. [Videos](#videos)
+9. [Blogs / Other References](#blogs--other-references)
+10. [Courses](#courses)
+11. [Next steps](#next-steps)
 
 ## Theoretical Concepts
 **Duration: 2 weeks**
@@ -105,8 +104,6 @@ A sufficiently large quantum computer breaks RSA, DH and ECC (Shor's algorithm) 
 - [ ] Generate an ML-DSA key pair and compare key/signature sizes against RSA-2048 and ECDSA P-256.
 - [ ] Produce a small cryptographic inventory for one service you own and mark each item deprecate-by-2030 or not.
 
-## Resources
-
 ## Hands-on Labs
 
 - [ ] [TryHackMe Practice](https://tryhackme.com/r/hacktivities/practice)
@@ -140,10 +137,6 @@ A sufficiently large quantum computer breaks RSA, DH and ECC (Shor's algorithm) 
 ## Courses
 
 - [ ] [Cryptography Module on TryHackMe](https://tryhackme.com/module/cryptography)
-
-## Certifications
-
-## Interview Questions
 
 ## Next steps
 - [Application Security Study Plan](application-security-study-plan.md)

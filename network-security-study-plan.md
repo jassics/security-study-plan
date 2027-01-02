@@ -6,9 +6,12 @@ But first, **what** is **network security** ? Network security includes all **me
 
 <br>
 
-This plan has several objectives, in short :
+**Estimated time:** 8 weeks at 3-4 hours/day
 
 ## In short
+
+This plan has several objectives, in short:
+
 - Understand networks and how it works
 - Common vulnerabilities and how to detect them
 - How to remedy these vulnerabilities and secure your network
@@ -19,13 +22,8 @@ This plan has several objectives, in short :
 3. [Network Attacks and Analysis](#network-attacks-and-analysis) - 2 weeks
 4. [Wireless and Advanced Topics](#wireless-and-advanced-topics) - 2 weeks
 5. [Resources](#resources)
-6. [Books](#books)
-7. [Videos](#videos)
-8. [Courses](#courses)
-9. [Certifications](#certifications)
-10. [Networking matters](#networking-matters)
-11. [Interview Questions](#interview-questions)
-12. [Next steps](#next-steps)
+6. [Networking matters](#networking-matters)
+7. [Next steps](#next-steps)
 
 ## Network Fundamentals
 **Duration: 2 weeks**
@@ -88,14 +86,6 @@ Expanding into wireless and more complex scenarios.
 ### Wireless and Advanced Topics
 - [ ] [RootMe Network Challenges](https://www.root-me.org/en/Challenges/Network/)
 
-## Books
-
-## Videos
-
-## Courses
-
-## Certifications
-
 ## Networking matters
 
 To finish with this plan, as I said above, you should at least create **free-accounts on platforms such as [tryhackme](https://tryhackme.com) or [rootme](https://root-me.org)**. This is useful to **learn cybersecurity** and developp **skills** and **knowledge**. 
@@ -105,8 +95,6 @@ You should create a [github](https://www.github.com) account too, to post code a
 <br>
 <br>
 A [X(twitter)](https://twitter.com) account can be **useful** too to **keep informed of cybersecurity news** and to **build a reputation into the domain**.
-
-## Interview Questions
 
 ## Next steps
 If you want to go deeper into monitoring, detection and incident response after Network Security, read the [Blue Team, Detection & Response Study Plan](blue-team-detection-response-study-plan.md).

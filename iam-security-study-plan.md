@@ -10,6 +10,8 @@ It will cover what you need to learn to excel at IAM from both **application** a
 
 ---
 
+**Estimated time:** 15-19 weeks at 3-4 hours/day
+
 ## In short
 
 - IAM is not just “creating users and groups” – it is access control for everything.

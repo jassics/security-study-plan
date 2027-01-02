@@ -8,6 +8,8 @@ Application Security is different from Web Security or commonly people think it 
 
 It is more towards shift left security including Threat Modeling, Secure Code Review, Secure Code Design, Training Developers, taking care of overall SDL process, and of course OWASP Top 10 web and API security. I have another page specifically for ["API Security Study Plan"](api-security-study-plan.md) because that skill also needs good time to learn.
 
+**Estimated time:** 6-12 months at 3-4 hours/day
+
 ## In short
 
 - AppSec is not Pentesting (Penetration Testing) or [Web Security](web-pentest-study-plan.md) (people use it generically).

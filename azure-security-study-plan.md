@@ -7,18 +7,19 @@ This study plan is designed to help you master Azure Security, from foundational
 
 ## In short
 
+- Takes you from Azure fundamentals to security engineering and operations.
+- Covers identity and access management, platform protection, and security operations.
+- Aligns with Microsoft certifications such as AZ-500 and the SC series.
+
 ## ToC
 1. [Azure Fundamentals](#azure-fundamentals) - 2 weeks
 2. [Identity and Access Management](#identity-and-access-management) - 2 weeks
 3. [Platform Protection](#platform-protection) - 2 weeks
 4. [Security Operations](#security-operations) - 2 weeks
 5. [Hands-on Labs](#hands-on-labs)
-6. [Books](#books)
-7. [Videos](#videos)
-8. [Courses](#courses)
-9. [Certifications](#certifications)
-10. [Interview Questions](#interview-questions)
-11. [Next steps](#next-steps)
+6. [Courses](#courses)
+7. [Certifications](#certifications)
+8. [Next steps](#next-steps)
 
 ## Azure Fundamentals
 **Duration: 2 weeks**
@@ -96,10 +97,6 @@ Monitoring and responding to threats.
 - [ ] [Azure Citadel](https://azurecitadel.com/)
 - [ ] [Microsoft GitHub Labs](https://github.com/MicrosoftLearning) (Search for AZ-500)
 
-## Books
-
-## Videos
-
 ## Courses
 
 - [ ] [Microsoft Learn: Azure Security Engineer](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/)
@@ -111,8 +108,6 @@ Monitoring and responding to threats.
 - [ ] **SC-900:** Security, Compliance, and Identity Fundamentals.
 - [ ] **SC-200:** Security Operations Analyst (Sentinel/Defender focus).
 - [ ] **SC-300:** Identity and Access Administrator (Entra ID focus).
-
-## Interview Questions
 
 ## Next steps
 - [Common Security Skills Study Plan](common-skills-study-plan.md)

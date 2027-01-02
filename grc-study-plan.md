@@ -3,7 +3,13 @@ Here’s a detailed study plan for GRC (Governance, Risk, and Compliance) profes
 
 ![GRC Study Plan](images/grc-study-plan.png)
 
+**Estimated time:** 10 weeks at 3-4 hours/day
+
 ## In short
+
+- Written for both beginners and working GRC (Governance, Risk, and Compliance) professionals.
+- Covers GRC fundamentals, governance and policy, risk management, and compliance and auditing.
+- Ends with GRC tools, metrics, and operations.
 
 ## ToC
 1. [Introduction into GRC](#introduction-into-grc)
@@ -12,15 +18,13 @@ Here’s a detailed study plan for GRC (Governance, Risk, and Compliance) profes
 4. [Risk Management Deep Dive](#risk-management-deep-dive) - 2 weeks
 5. [Compliance and Auditing](#compliance-and-auditing) - 2 weeks
 6. [Tools, Metrics and Operations](#tools-metrics-and-operations) - 2 weeks
-7. [Resources](#resources)
-8. [Books](#books)
-9. [Videos](#videos)
-10. [Blogs / Other References](#blogs--other-references)
-11. [Courses](#courses)
-12. [Certifications](#certifications)
-13. [Networking matters](#networking-matters)
-14. [Interview Questions](#interview-questions)
-15. [Next steps](#next-steps)
+7. [Books](#books)
+8. [Videos](#videos)
+9. [Blogs / Other References](#blogs--other-references)
+10. [Courses](#courses)
+11. [Certifications](#certifications)
+12. [Networking matters](#networking-matters)
+13. [Next steps](#next-steps)
 
 ## Introduction into GRC
 GRC is an initialism that denotes Governance, Risk, and Compliance, but the reality is much more. GRC is the integrated collection of capabilities that enable an organization to reliably achieve objectives, address uncertainty, and act with integrity.
@@ -330,8 +334,6 @@ Measuring the effectiveness of a GRC program involves establishing metrics that 
 - [ ] Risk Exposure Reduction: Measures the overall reduction in risk exposure across different categories (operational, financial, legal) as a result of GRC activities.
 - [ ] Audit Results: Successful internal or external audit outcomes indicate strong GRC processes.
 
-## Resources
-
 ## Books
 - [ ] *“Governance, Risk, and Compliance Handbook for Financial Services”* by J. J. Stone
 - [ ] *“Managing Risk in Information Systems”* by D. G. Peltier
@@ -375,8 +377,6 @@ Measuring the effectiveness of a GRC program involves establishing metrics that 
 - [ ] **ISACA:** Offers resources, forums, and events for GRC professionals.
 - [ ] **GRC Summit:** An annual event where professionals can network and learn about the latest in GRC.
 - [ ] **ISC2 Community:** An active group where professionals help each other through various ways including meetup, training, guidance, job referrals etc.
-
-## Interview Questions
 
 ## Next steps
 - [GenAI Security Study Plan](genai-security-study-plan.md)

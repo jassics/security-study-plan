@@ -5,7 +5,13 @@ I am making the study plan irrespective of job role under AWS Security category.
 So, check how much you can cover and close the checkbox. The more you close, the better candidate you are for the job role.
 Also, I assume you have already checked and comfortable with [Common Security Skills study plan](common-skills-study-plan.md).
 
+**Estimated time:** 11-15 weeks at 3-4 hours/day
+
 ## In short
+
+- Not tied to one job title: it suits AWS security analysts, researchers, engineers, cloud security operations experts, and managers.
+- Starts with AWS fundamentals such as IAM and core services, then moves to AWS native security skills.
+- Continues with the current AWS security landscape, whitepapers, pentesting skills, and common benchmarks and frameworks.
 
 ## ToC
 1. [AWS Fundamentals](#aws-fundamentals) - 2-3 weeks
@@ -15,14 +21,9 @@ Also, I assume you have already checked and comfortable with [Common Security Sk
 5. [Check your AWS Pentesting Skills](#check-your-aws-pentesting-skills) - 2-3 weeks
 6. [Check your Knowledge against common security benchmark and frameworks](#check-your-knowledge-against-common-security-benchmark-and-frameworks)
 7. [AWS Security Videos and Courses](#aws-security-videos-and-courses)
-8. [AWS Security Interview Questions](#aws-security-interview-questions)
-9. [People to follow on twitter](#people-to-follow-on-twitter)
-10. [Books](#books)
-11. [Videos](#videos)
-12. [Courses](#courses)
-13. [Certifications](#certifications)
-14. [Interview Questions](#interview-questions)
-15. [Next steps](#next-steps)
+8. [People to follow on twitter](#people-to-follow-on-twitter)
+9. [Interview Questions](#interview-questions)
+10. [Next steps](#next-steps)
 
 ## AWS Fundamentals
 **Duration: 2-3 weeks**
@@ -167,9 +168,6 @@ AWS has awesome lists of whitepapers related to AWS Security. We are adding few 
 ## AWS Security Videos and Courses
 Check [**Awesome AWS Security**](https://github.com/jassics/awesome-aws-security) repo for more details on book, videos, courses etc.
 
-## AWS Security Interview Questions
-I have a [separate repo for skills roadmap and interview questions](https://github.com/jassics/cybersecurity-interview-questions/blob/main/aws-security-interview-questions.md). I will keep it updated time to time. You can star it or [fork it](https://github.com/jassics/cybersecurity-skills-career-roadmap/fork). 
-
 ## People to follow on twitter
 - [ ] [Abhay Bhargav](https://twitter.com/abhaybhargav)
 - [ ] [Scott Piper](https://twitter.com/0xdabbad00)
@@ -177,15 +175,8 @@ I have a [separate repo for skills roadmap and interview questions](https://gith
 - [ ] [Aakash Mahajan](https://twitter.com/makash)
 - [ ] [Sanjeev Jaiswal](https://twitter.com/jassics)
 
-## Books
-
-## Videos
-
-## Courses
-
-## Certifications
-
 ## Interview Questions
+I have a [separate repo for skills roadmap and interview questions](https://github.com/jassics/cybersecurity-interview-questions/blob/main/aws-security-interview-questions.md). I will keep it updated time to time. You can star it or [fork it](https://github.com/jassics/cybersecurity-skills-career-roadmap/fork).
 
 ## Next steps
 - [Azure Security Study Plan](azure-security-study-plan.md)

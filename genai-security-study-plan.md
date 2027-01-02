@@ -20,7 +20,14 @@ Note: I am not writing anything that would require core AI/ML skills. It's all a
 > [!IMPORTANT]  
 > This field is still evolving, so our repo would too! Stay tuned!
 
+**Estimated time:** 6-9 months at 3-4 hours/day
+
 ## In short
+
+- Focuses on the security side of GenAI; core AI/ML skills are not required.
+- Covers GenAI fundamentals, prompt engineering, RAG, fine-tuning, AI agents, agentic AI, and MCP.
+- Also covers governance and compliance, threat modeling, security tools, and using GenAI as a security engineer.
+- The field is still evolving, and so is this plan.
 
 ## ToC
 1. [Organizational Capabilities that you can be job ready after going through mentioned study plan](#organizational-capabilities-that-you-can-be-job-ready-after-going-through-mentioned-study-plan)
@@ -35,13 +42,11 @@ Note: I am not writing anything that would require core AI/ML skills. It's all a
 10. [GenAI Interview Questions](#genai-interview-questions)
 11. [GenAI Security Tools](#genai-security-tools)
 12. [Hands-on Labs](#hands-on-labs)
-13. [Books](#books)
-14. [Videos](#videos)
-15. [Blogs / Other References](#blogs--other-references)
-16. [Courses](#courses)
-17. [Certifications](#certifications) - on your bandwidth and wish
-18. [Interview Questions](#interview-questions)
-19. [Next steps](#next-steps)
+13. [Videos](#videos)
+14. [Blogs / Other References](#blogs--other-references)
+15. [Courses](#courses)
+16. [Certifications](#certifications) - on your bandwidth and wish
+17. [Next steps](#next-steps)
 ---
 ![GenAI Security Study Plan for quick save](images/ai-security-study-roadmap.png)
 
@@ -710,8 +715,6 @@ This section flips the lens: instead of securing GenAI systems, it covers using 
 - [ ] [Prompt Airlines: AI Security CTF](https://promptairlines.com/)
 - [ ] [SecOps Group: Certified AI/ML Pentester Exam](https://secops.group/product/certified-ai-ml-pentester/)
 
-## Books
-
 ## Videos
 - [ ] **Videos**
 - [ ] [WhyLabs: Intro to LLM Security](https://www.youtube.com/watch?v=dj1H4g4YSlU)
@@ -813,8 +816,6 @@ This section flips the lens: instead of securing GenAI systems, it covers using 
 - [ ] [IBM GenAI for Cybersecurity Professionals](https://www.coursera.org/specializations/generative-ai-for-cybersecurity-professionals)
 
 ---
-
-## Interview Questions
 
 ## Next steps
 - [Application Security Study Plan](application-security-study-plan.md)

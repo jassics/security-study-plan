@@ -4,7 +4,13 @@ I am making the study plan irrespective of job role under GCP Security category.
 So, check how much you can cover and learn practically. The more you are good at these concepts, the better candidate you are for the job role.
 Also, I assume you have already checked and comfortable with [Common Security Skills study plan](common-skills-study-plan.md).
 
+**Estimated time:** 10-14 weeks at 3-4 hours/day
+
 ## In short
+
+- Not tied to one job title: it suits cloud security analysts, researchers, engineers, operations experts, managers, and governance roles.
+- Starts with a GCP security skills checklist, then moves to GCP native security skills.
+- Continues with GCP whitepapers, pentesting skills, and common benchmarks and frameworks.
 
 ## ToC
 1. [GCP Security Skills Learning and Checklist](#gcp-security-skills-learning-and-checklist) - 2-3 weeks
@@ -12,12 +18,10 @@ Also, I assume you have already checked and comfortable with [Common Security Sk
 3. [GCP Security Whitepapers](#gcp-security-whitepapers) - 2 weeks
 4. [Check your GCP Pentesting Skills](#check-your-gcp-pentesting-skills) - 2-3 weeks
 5. [Check your Knowledge against common security benchmark and frameworks](#check-your-knowledge-against-common-security-benchmark-and-frameworks)
-6. [Books](#books)
-7. [Videos](#videos)
-8. [Courses](#courses)
-9. [Certifications](#certifications)
-10. [Interview Questions](#interview-questions)
-11. [Next steps](#next-steps)
+6. [Videos](#videos)
+7. [Courses](#courses)
+8. [Interview Questions](#interview-questions)
+9. [Next steps](#next-steps)
 
 ## GCP Security Skills Learning and Checklist
 **Duration: 2-3 weeks**
@@ -149,8 +153,6 @@ GCP has awesome lists of whitepapers related to GCP Security. We are adding few 
 - [ ] [NIST CSF for GCP](https://services.google.com/fh/files/misc/gcp_nist_cybersecurity_framework.pdf) - NIST CSF 2.0 (February 2024) is the current framework version, so cross-check anything in this mapping that predates it
 - [ ] [ISO/IEC 27017](https://www.iso.org/standard/82878.html) - cloud-specific controls built on ISO/IEC 27002, for both cloud customers and providers. Current edition is ISO/IEC 27017:2026 (revising the 2015 edition); it is a paid standard, so use the official ISO page rather than a random mirror
 
-## Books
-
 ## Videos
 
 - [ ] [GCP Cloud Security Features](https://www.youtube.com/watch?v=83IwaIaBRRU)
@@ -160,8 +162,6 @@ GCP has awesome lists of whitepapers related to GCP Security. We are adding few 
 ## Courses
 
 - [ ] [Managing Secuirty in Google Cloud](https://www.cloudskillsboost.google/course_templates/21)
-
-## Certifications
 
 ## Interview Questions
 I have a _[separate repo for GCP Security interview questions](https://github.com/jassics/security-interview-questions/blob/main/gcp-security-interview-questions.md)._ I will keep it updated time to time. You can **star** it or **[fork it](https://github.com/jassics/security-interview-questions/fork).** 

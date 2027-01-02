@@ -14,7 +14,14 @@ I will explain very basic or just the overview so that you can start learning th
 
 **Note:** Usually it will take you 3-6 months to be good at the API Security fundamentals to get a job at entry level.
 
+**Estimated time:** 3-6 months at 3-4 hours/day
+
 ## In short
+
+- Covers API security as part of the AppSec domain: fundamentals, common API vulnerabilities, labs, and tools.
+- You should already know how websites work, how API endpoints handle requests and responses, and the basics of coding.
+- [OWASP Top 10 for API 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/) is the main reference, alongside the OWASP Top 10 for web.
+- Explanations stay at overview level, so use them as a starting point for deeper study.
 
 ## ToC
 1. [API Fundamentals](#api-fundamentals) - 2 weeks

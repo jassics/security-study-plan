@@ -25,8 +25,7 @@
 7. [Videos](#videos)
 8. [Courses](#courses)
 9. [Certifications](#certifications)
-10. [Interview Questions](#interview-questions)
-11. [Next steps](#next-steps)
+10. [Next steps](#next-steps)
 
 ## Threat Modeling Fundamentals
 **Duration: 2 weeks**
@@ -170,8 +169,6 @@ Scaling and integrating into SDLC.
 
 ## Certifications
 - [ ] [Certified Threat Modeling Professional by Practical DevSecOps](https://www.practical-devsecops.com/certified-threat-modeling-professional/)
-
-## Interview Questions
 
 ## Next steps
 After learning Threat Modeling, you can connect it with monitoring and incident response by exploring the [Blue Team, Detection & Response Study Plan](blue-team-detection-response-study-plan.md).

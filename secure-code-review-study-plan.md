@@ -2,7 +2,13 @@
 
 This study plan is designed to help you master the art of Secure Code Review. It covers methodologies, common vulnerabilities, tools, and best practices for identifying security flaws in source code.
 
+**Estimated time:** 9-10 weeks at 3-4 hours/day
+
 ## In short
+
+- Covers how to find security flaws in source code: methodologies, common vulnerabilities, and best practices.
+- Includes review process, checklists, tools, and automation.
+- Has a dedicated section on reviewing AI-generated code.
 
 ## ToC
 1. [Code Review Fundamentals](#code-review-fundamentals) - 2 weeks
@@ -11,12 +17,7 @@ This study plan is designed to help you master the art of Secure Code Review. It
 4. [Reviewing AI-Generated Code](#reviewing-ai-generated-code) - 1-2 weeks
 5. [Tools and Automation](#tools-and-automation) - 2 weeks
 6. [Resources](#resources)
-7. [Books](#books)
-8. [Videos](#videos)
-9. [Courses](#courses)
-10. [Certifications](#certifications)
-11. [Interview Questions](#interview-questions)
-12. [Next steps](#next-steps)
+7. [Next steps](#next-steps)
 
 ## Code Review Fundamentals
 **Duration: 2 weeks**
@@ -142,16 +143,6 @@ Enhancing manual review with tools.
 - [ ] [Secure Code Warrior](https://www.securecodewarrior.com/) (Free trial/community)
 - [ ] [SonarQube Rules documentation](https://docs.sonarsource.com/sonarqube-server/quality-standards-administration/managing-rules/rules) (Learn by seeing bad vs good code – the old `rules.sonarsource.com` explorer has been retired; browse the rules catalog from a SonarQube Server/Cloud instance)
 - [ ] [RansomLeak Application Security](https://ransomleak.com/catalogue/application-security/) (Free, exploit-then-fix OWASP Top 10 labs)
-
-## Books
-
-## Videos
-
-## Courses
-
-## Certifications
-
-## Interview Questions
 
 ## Next steps
 - [Software Supply Chain Security Study Plan](software-supply-chain-security-study-plan.md)
