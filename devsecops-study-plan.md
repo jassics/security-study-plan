@@ -14,13 +14,16 @@ It is more towards:
 
 Usually it will take you 6-12 months to be good at the DevSecOps fundamentals to get a job at entry level or move laterally from AppSec/DevOps into a DevSecOps role.
 
+**Estimated time:** 6-12 months at 3-4 hours/day
+**Prerequisites:** [Common Security Skills Study Plan](common-skills-study-plan.md)
+
 ## In short
 
-1. DevSecOps is not a separate silo – it is how development, security, and operations work together.
-2. Think more of a combination of developer, DevOps/SRE, and security engineer.
-3. You should be comfortable with CI/CD systems, containers, and basic cloud concepts.
-4. You should know enough Application Security to choose and tune the right checks.
-5. Automation, feedback loops, and culture change are as important as tools.
+- DevSecOps is not a separate silo – it is how development, security, and operations work together.
+- Think more of a combination of developer, DevOps/SRE, and security engineer.
+- You should be comfortable with CI/CD systems, containers, and basic cloud concepts.
+- You should know enough Application Security to choose and tune the right checks.
+- Automation, feedback loops, and culture change are as important as tools.
 
 ## ToC
 1. [DevSecOps Fundamentals](#devsecops-fundamentals) - 3-4 weeks
@@ -34,6 +37,7 @@ Usually it will take you 6-12 months to be good at the DevSecOps fundamentals to
 9. [Courses](#courses)
 10. [Certifications](#certifications)
 11. [Interview Questions](#interview-questions)
+12. [Next steps](#next-steps)
 
 ## DevSecOps Fundamentals
 **Duration: 3-4 weeks**
@@ -41,23 +45,23 @@ Usually it will take you 6-12 months to be good at the DevSecOps fundamentals to
 Goal here is to understand what DevSecOps is and what problems it tries to solve.
 
 ### Week 1-2: Evolution & Goals
-1. Understand the evolution:
-   1. Dev → DevOps → DevSecOps.
-   2. Why traditional "security at the end" does not work.
-2. Read or refresh related study plans:
-   1. [Application Security Study Plan](application-security-study-plan.md)
-   2. [Security Development Lifecycle (SDL) Study Plan](secure-software-development-lifecycle-study-plan.md)
-   3. Relevant cloud security study plan(s) (AWS/Azure/GCP) if you know your focus.
+- [ ] Understand the evolution:
+  - [ ] Dev → DevOps → DevSecOps.
+  - [ ] Why traditional "security at the end" does not work.
+- [ ] Read or refresh related study plans:
+  - [ ] [Application Security Study Plan](application-security-study-plan.md)
+  - [ ] [Security Development Lifecycle (SDL) Study Plan](secure-software-development-lifecycle-study-plan.md)
+  - [ ] Relevant cloud security study plan(s) (AWS/Azure/GCP) if you know your focus.
 
 ### Week 3-4: Responsibilities & Shift Left
-1. Understand the main DevSecOps goals:
-   1. Shift security left (earlier in SDLC) and right (monitoring in production).
-   2. Make security part of the delivery pipeline, not a blocking afterthought.
-   3. Provide self-service security capabilities for product teams.
-2. Know typical DevSecOps responsibilities:
-   1. Designing and maintaining security checks in CI/CD.
-   2. Working with platform/DevOps teams to define secure defaults.
-   3. Helping AppSec/Product Security scale via automation.
+- [ ] Understand the main DevSecOps goals:
+  - [ ] Shift security left (earlier in SDLC) and right (monitoring in production).
+  - [ ] Make security part of the delivery pipeline, not a blocking afterthought.
+  - [ ] Provide self-service security capabilities for product teams.
+- [ ] Know typical DevSecOps responsibilities:
+  - [ ] Designing and maintaining security checks in CI/CD.
+  - [ ] Working with platform/DevOps teams to define secure defaults.
+  - [ ] Helping AppSec/Product Security scale via automation.
 
 ## CI/CD and Automation Basics
 **Duration: 3-4 weeks**
@@ -65,22 +69,22 @@ Goal here is to understand what DevSecOps is and what problems it tries to solve
 You cannot do DevSecOps effectively without basic CI/CD understanding.
 
 ### Week 5-6: Platforms & Stages
-1. Learn one or two CI/CD platforms in depth (e.g., GitHub Actions, GitLab CI, Jenkins, Azure DevOps, CircleCI – depending on your environment).
-2. Understand common pipeline stages:
-   1. Build
-   2. Unit/Integration tests
-   3. Security tests
-   4. Packaging and artifact management
-   5. Deployment
+- [ ] Learn one or two CI/CD platforms in depth (e.g., GitHub Actions, GitLab CI, Jenkins, Azure DevOps, CircleCI – depending on your environment).
+- [ ] Understand common pipeline stages:
+  - [ ] Build
+  - [ ] Unit/Integration tests
+  - [ ] Security tests
+  - [ ] Packaging and artifact management
+  - [ ] Deployment
 
 ### Week 7-8: Infrastructure & Practice
-1. Learn infrastructure around pipelines:
-   1. Repositories and branching strategies.
-   2. Environments (dev, test, stage, prod).
-   3. Secrets management for pipelines.
-2. Practice:
-   1. Create a simple app and add a basic CI pipeline (build + tests).
-   2. Then plan where security checks will be plugged in (SAST, SCA, etc.).
+- [ ] Learn infrastructure around pipelines:
+  - [ ] Repositories and branching strategies.
+  - [ ] Environments (dev, test, stage, prod).
+  - [ ] Secrets management for pipelines.
+- [ ] Practice:
+  - [ ] Create a simple app and add a basic CI pipeline (build + tests).
+  - [ ] Then plan where security checks will be plugged in (SAST, SCA, etc.).
 
 ## Security Testing in the Pipeline
 **Duration: 4-6 weeks**
@@ -88,30 +92,30 @@ You cannot do DevSecOps effectively without basic CI/CD understanding.
 Here you focus on what kinds of security checks you can automate and where.
 
 ### Week 9-11: SAST, SCA & Secrets
-1. Static Application Security Testing (SAST)
-   1. What it is good at and its limitations (false positives, language support).
-   2. Where to run it in the pipeline (typically on pull request/merge).
-   3. How to configure basic rules and quality gates.
-2. Software Composition Analysis (SCA) / Dependency Scanning
-   1. Why vulnerable dependencies are a big risk.
-   2. License risks and SBOM basics.
-   3. Automating dependency checks and upgrade workflows.
-3. Secrets Detection
-   1. Preventing API keys and passwords from being committed.
-   2. Pre-commit hooks vs pipeline checks.
+- [ ] Static Application Security Testing (SAST)
+  - [ ] What it is good at and its limitations (false positives, language support).
+  - [ ] Where to run it in the pipeline (typically on pull request/merge).
+  - [ ] How to configure basic rules and quality gates.
+- [ ] Software Composition Analysis (SCA) / Dependency Scanning
+  - [ ] Why vulnerable dependencies are a big risk.
+  - [ ] License risks and SBOM basics.
+  - [ ] Automating dependency checks and upgrade workflows.
+- [ ] Secrets Detection
+  - [ ] Preventing API keys and passwords from being committed.
+  - [ ] Pre-commit hooks vs pipeline checks.
 
 ### Week 12-14: DAST & Container Scanning
-1. Dynamic Application Security Testing (DAST) and API testing
-   1. Basic idea of black-box testing against running apps/APIs.
-   2. Where in the delivery process to run it (e.g., pre-prod env).
-2. Container and Image Scanning
-   1. Base image vulnerabilities.
-   2. Application packages inside containers.
-   3. Integrating scanning into image build process.
+- [ ] Dynamic Application Security Testing (DAST) and API testing
+  - [ ] Basic idea of black-box testing against running apps/APIs.
+  - [ ] Where in the delivery process to run it (e.g., pre-prod env).
+- [ ] Container and Image Scanning
+  - [ ] Base image vulnerabilities.
+  - [ ] Application packages inside containers.
+  - [ ] Integrating scanning into image build process.
 
 You do not need to be an expert in every tool, but you should understand **which type of test** fits which risk and where in the pipeline it makes sense.
 
-4. **AI-in-pipeline risk (emerging):** review AI-generated code merged via Copilot-style tools with the same SAST/SCA gates as human-written code, treat agentic CI/CD tooling (bots that open PRs, auto-merge, or run pipeline steps) as a privileged identity to scope and audit, and vet MCP servers/plugins used by AI dev tools for supply-chain risk before granting them repo or pipeline access. See [Software Supply Chain Security Study Plan](software-supply-chain-security-study-plan.md) for the SCA/provenance side of this.
+- [ ] **AI-in-pipeline risk (emerging):** review AI-generated code merged via Copilot-style tools with the same SAST/SCA gates as human-written code, treat agentic CI/CD tooling (bots that open PRs, auto-merge, or run pipeline steps) as a privileged identity to scope and audit, and vet MCP servers/plugins used by AI dev tools for supply-chain risk before granting them repo or pipeline access. See [Software Supply Chain Security Study Plan](software-supply-chain-security-study-plan.md) for the SCA/provenance side of this.
 
 ## Cloud, Containers and IaC Security
 **Duration: 4-6 weeks**
@@ -119,22 +123,22 @@ You do not need to be an expert in every tool, but you should understand **which
 Most DevSecOps work today happens around cloud-native stacks.
 
 ### Week 15-17: Containers & Orchestration
-1. Containers and orchestration:
-   1. Basics of Docker (images, containers, Dockerfile).
-   2. Basics of Kubernetes or your orchestration platform (pods, services, deployments, namespaces).
-   3. Common container security risks (running as root, capabilities, image provenance).
+- [ ] Containers and orchestration:
+  - [ ] Basics of Docker (images, containers, Dockerfile).
+  - [ ] Basics of Kubernetes or your orchestration platform (pods, services, deployments, namespaces).
+  - [ ] Common container security risks (running as root, capabilities, image provenance).
 
 ### Week 18-20: IaC & Baselines
-1. Infrastructure as Code (IaC):
-   1. Terraform, CloudFormation, ARM/Bicep, etc.
-   2. Why IaC is powerful for repeatable, auditable infrastructure.
-   3. Typical misconfigurations (open security groups, public buckets, missing encryption).
-2. Cloud security baselines:
-   1. Align with your cloud study plan(s) for core cloud security concepts.
-   2. Understand provider-native security services (e.g., security center, config, guardrails).
-3. DevSecOps role here:
-   1. Integrate image and IaC scanning into pipelines.
-   2. Enforce baseline policies via policy-as-code (e.g., OPA/Conftest, admission controllers).
+- [ ] Infrastructure as Code (IaC):
+  - [ ] Terraform, CloudFormation, ARM/Bicep, etc.
+  - [ ] Why IaC is powerful for repeatable, auditable infrastructure.
+  - [ ] Typical misconfigurations (open security groups, public buckets, missing encryption).
+- [ ] Cloud security baselines:
+  - [ ] Align with your cloud study plan(s) for core cloud security concepts.
+  - [ ] Understand provider-native security services (e.g., security center, config, guardrails).
+- [ ] DevSecOps role here:
+  - [ ] Integrate image and IaC scanning into pipelines.
+  - [ ] Enforce baseline policies via policy-as-code (e.g., OPA/Conftest, admission controllers).
 
 ## Platform Guardrails and Governance
 **Duration: 3-4 weeks**
@@ -142,19 +146,19 @@ Most DevSecOps work today happens around cloud-native stacks.
 DevSecOps is also about **secure platforms**, not only individual pipelines.
 
 ### Week 21-24: Guardrails & Governance
-1. Understand platform engineering concepts:
-   1. Internal developer platforms.
-   2. Golden paths and templates.
-2. Typical security guardrails:
-   1. Standardized service templates with logging, monitoring, and security defaults.
-   2. Centralized identity and access patterns.
-   3. Network policies and ingress/egress controls.
-3. Governance and approvals:
-   1. When approval workflows are necessary.
-   2. Automating checks so humans mainly handle exceptions.
-4. Work with Product Security / AppSec / Cloud Security to define:
-   1. Minimal controls all services must have.
-   2. Exception handling and risk acceptance process.
+- [ ] Understand platform engineering concepts:
+  - [ ] Internal developer platforms.
+  - [ ] Golden paths and templates.
+- [ ] Typical security guardrails:
+  - [ ] Standardized service templates with logging, monitoring, and security defaults.
+  - [ ] Centralized identity and access patterns.
+  - [ ] Network policies and ingress/egress controls.
+- [ ] Governance and approvals:
+  - [ ] When approval workflows are necessary.
+  - [ ] Automating checks so humans mainly handle exceptions.
+- [ ] Work with Product Security / AppSec / Cloud Security to define:
+  - [ ] Minimal controls all services must have.
+  - [ ] Exception handling and risk acceptance process.
 
 ## Metrics, Feedback and Culture
 **Duration: 2-3 weeks**
@@ -162,43 +166,43 @@ DevSecOps is also about **secure platforms**, not only individual pipelines.
 DevSecOps is as much about **people and feedback** as it is about tools.
 
 ### Week 25-27: Metrics & Culture
-1. Metrics you might track:
-   1. Security findings per pipeline or service (and trends).
-   2. MTTR for security issues.
-   3. Adoption of security checks (percentage of services with SAST/SCA/etc.).
-2. Feedback loops:
-   1. Making scanner results visible and understandable to developers.
-   2. Fast feedback on pull requests.
-   3. Security office hours or help channels.
-3. Culture and enablement:
-   1. Security champions in teams.
-   2. Training developers on interpreting and fixing findings.
-   3. Keeping friction low – avoid turning tools into constant blockers.
+- [ ] Metrics you might track:
+  - [ ] Security findings per pipeline or service (and trends).
+  - [ ] MTTR for security issues.
+  - [ ] Adoption of security checks (percentage of services with SAST/SCA/etc.).
+- [ ] Feedback loops:
+  - [ ] Making scanner results visible and understandable to developers.
+  - [ ] Fast feedback on pull requests.
+  - [ ] Security office hours or help channels.
+- [ ] Culture and enablement:
+  - [ ] Security champions in teams.
+  - [ ] Training developers on interpreting and fixing findings.
+  - [ ] Keeping friction low – avoid turning tools into constant blockers.
 
 ## Books
 
-1. Any solid DevOps/Continuous Delivery book to understand the base culture and practices.
-2. Books on building Application Security programs (see Application Security plan) – useful for understanding what you are automating.
-3. Books on cloud-native security and container security that include CI/CD viewpoints.
+- [ ] Any solid DevOps/Continuous Delivery book to understand the base culture and practices.
+- [ ] Books on building Application Security programs (see Application Security plan) – useful for understanding what you are automating.
+- [ ] Books on cloud-native security and container security that include CI/CD viewpoints.
 
 ## Videos
 
-1. Conference talks on DevSecOps (OWASP, DevOpsDays, KubeCon, etc.).
-2. Videos showing real-world CI/CD security implementations.
-3. Talks on security automation, policy-as-code, and platform engineering.
+- [ ] Conference talks on DevSecOps (OWASP, DevOpsDays, KubeCon, etc.).
+- [ ] Videos showing real-world CI/CD security implementations.
+- [ ] Talks on security automation, policy-as-code, and platform engineering.
 
 ## Courses
 
-1. DevSecOps-focused courses that cover CI/CD, automation, and security tooling.
-2. Cloud-native security courses that include pipeline and platform topics.
-3. Container and Kubernetes security courses that show how to integrate checks into pipelines.
-4. [RansomLeak developer track](https://ransomleak.com/catalogue/git-security/) - Git, CI/CD, container, and cloud security labs in the browser
+- [ ] DevSecOps-focused courses that cover CI/CD, automation, and security tooling.
+- [ ] Cloud-native security courses that include pipeline and platform topics.
+- [ ] Container and Kubernetes security courses that show how to integrate checks into pipelines.
+- [ ] [RansomLeak developer track](https://ransomleak.com/catalogue/git-security/) - Git, CI/CD, container, and cloud security labs in the browser
 
 ## Certifications
 
-1. Cloud security certifications related to your main cloud provider (AWS/Azure/GCP).
-2. DevOps/Cloud-native certifications that cover CI/CD and containers.
-3. Application Security or Secure SDLC certifications if you want to emphasize the security side.
+- [ ] Cloud security certifications related to your main cloud provider (AWS/Azure/GCP).
+- [ ] DevOps/Cloud-native certifications that cover CI/CD and containers.
+- [ ] Application Security or Secure SDLC certifications if you want to emphasize the security side.
 
 ## Interview Questions
 
@@ -206,8 +210,13 @@ You can reuse many questions from the [Application Security interview questions]
 
 Additional DevSecOps-focused questions could be:
 
-1. How would you add security checks into an existing CI/CD pipeline without slowing teams down too much?
-2. How do you decide which security tools to run on pull requests vs in nightly builds?
-3. How would you integrate container and IaC scanning into the delivery process?
-4. How would you measure the success of a DevSecOps initiative over 6–12 months?
+- [ ] How would you add security checks into an existing CI/CD pipeline without slowing teams down too much?
+- [ ] How do you decide which security tools to run on pull requests vs in nightly builds?
+- [ ] How would you integrate container and IaC scanning into the delivery process?
+- [ ] How would you measure the success of a DevSecOps initiative over 6–12 months?
 
+## Next steps
+- [Application Security Study Plan](application-security-study-plan.md)
+- [Secure Software Development Lifecycle Study Plan](secure-software-development-lifecycle-study-plan.md)
+- [Software Supply Chain Security Study Plan](software-supply-chain-security-study-plan.md)
+- [Common Security Skills Study Plan](common-skills-study-plan.md)

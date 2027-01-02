@@ -1,0 +1,7 @@
+# Lychee configuration for the Markdown link check in CI.
+# Only local files and anchors are checked so the workflow stays deterministic
+# and does not fail on external sites, rate limits, or network outages.
+offline = true
+include_fragments = "anchor-only"
+no_progress = true
+exclude_path = ["^\\.git/", "^node_modules/"]

@@ -138,3 +138,5 @@ You can check [some common answers from here](https://ayedot.com/119/MiniBlog/Ge
 
 ## Let's contribute and grow this repo together
 **Want to contribute? Please [fork the repo](https://github.com/jassics/security-study-plan/fork) and [send PR for review](https://github.com/jassics/security-study-plan/pulls)**
+
+For a new study plan, start from [_template.md](_template.md) and keep the section order, durations, and `- [ ]` checkbox style consistent with the existing plans.
